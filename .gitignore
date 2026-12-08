@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+certs/
+users.json
+logs/
+uploads/
+reports/
+*.tmp
